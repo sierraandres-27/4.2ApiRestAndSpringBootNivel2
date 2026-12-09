@@ -1,42 +1,42 @@
-# Sprint 4 - Proyecto Spring Boot
+# Sprint 4 - Spring Boot Project
 
-En este sprint profundizaremos en el uso del framework **Spring Boot** y exploraremos cómo desarrollar una API RESTful utilizando diferentes tecnologías y herramientas. A continuación, se presenta el contenido y los objetivos principales del sprint.
+In this sprint, we will explore the **Spring Boot** framework and learn how to develop a RESTful API using different technologies and tools. Below are the main topics and learning objectives covered in this sprint.
 
-## 📁 Contenidos Sprint 4
+## 📁 Sprint 4 Contents
 
-Este sprint se centra en:
+This sprint focuses on:
 
-- **Conocer la estructura básica de un proyecto Spring Boot.**
-- **Profundizar en el protocolo HTTP**, las peticiones HTTP con Postman y la creación de microservicios.
-- Uso de **anotaciones**, **separación de capas** y **configuración rápida** en Spring Boot.
+- **Understanding the basic structure of a Spring Boot project.**
+- **Exploring the HTTP protocol**, making HTTP requests with Postman, and creating microservices.
+- Using **annotations**, **layered architecture**, and **simplified configuration** in Spring Boot.
 
-### 1. Introducción a Spring
+### 1. Introduction to Spring
 
-En esta sección se proporcionará una introducción al framework **Spring**. Los principales puntos que cubriremos son:
+This section introduces the **Spring Framework**. The main topics covered include:
 
-- Uso del protocolo **HTTP**.
-- Realización de **peticiones HTTP** mediante la herramienta **Postman**.
-- Gestión de dependencias utilizando **Maven** y **Gradle**.
+- Working with the **HTTP protocol**.
+- Making **HTTP requests** using **Postman**.
+- Managing project dependencies with **Maven** and **Gradle**.
 
-### 2. API Rest con Spring Boot
+### 2. REST API with Spring Boot
 
-En esta parte del sprint, desarrollaremos una API RESTful utilizando **Spring Boot**. Implementaremos un CRUD (Create, Read, Update, Delete) y lo conectaremos con 3 bases de datos diferentes: **H2**, **MySQL** y **MongoDB**.
+In this part of the sprint, we will develop a RESTful API using **Spring Boot**. We will implement CRUD (Create, Read, Update, Delete) operations and connect the application to three different databases: **H2**, **MySQL**, and **MongoDB**.
 
-Los aspectos clave incluyen:
+Key topics include:
 
-- Implementación de **HTTP Verbos**: GET, POST, PUT, DELETE.
-- Uso de **HTTP Headers** para el manejo de cabeceras.
-- Gestión de **HTTP Status Codes** para manejar los códigos de respuesta.
-- Creación de microservicios con Spring Boot y gestión de las bases de datos mencionadas.
+- Implementing **HTTP methods**: GET, POST, PUT, and DELETE.
+- Using **HTTP headers** to manage request and response metadata.
+- Handling **HTTP status codes** to manage API responses.
+- Building microservices with Spring Boot and integrating the databases mentioned above.
 
 ---
 
-## 🛠 Herramientas utilizadas
+## 🛠 Technologies and Tools
 
-- **Spring Boot**: Framework para el desarrollo rápido de aplicaciones Java.
-- **Postman**: Herramienta para realizar peticiones HTTP y pruebas de APIs.
-- **Maven/Gradle**: Herramientas para la gestión de dependencias y construcción del proyecto.
-- **Bases de datos**:
-  - **H2**: Base de datos en memoria para pruebas rápidas.
-  - **MySQL**: Base de datos relacional.
-  - **MongoDB**: Base de datos NoSQL.
+- **Spring Boot**: Framework for rapid development of Java applications.
+- **Postman**: Tool for sending HTTP requests and testing APIs.
+- **Maven/Gradle**: Tools for dependency management and project builds.
+- **Databases**:
+  - **H2**: In-memory database for quick testing.
+  - **MySQL**: Relational database management system.
+  - **MongoDB**: NoSQL document database.
